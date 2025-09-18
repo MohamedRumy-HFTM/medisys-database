@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/01_SQL/medisys.sql" value="9cf6313b-e6ec-4916-ae23-dfd05bb806f2" />
+    <file url="file://$PROJECT_DIR$/01_SQL/medisys_test_queries.sql" value="9cf6313b-e6ec-4916-ae23-dfd05bb806f2" />
+    <file url="file://$PROJECT_DIR$/01_SQL/medisys_testdaten.sql" value="9cf6313b-e6ec-4916-ae23-dfd05bb806f2" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/9cf6313b-e6ec-4916-ae23-dfd05bb806f2/console.sql" value="9cf6313b-e6ec-4916-ae23-dfd05bb806f2" />
+  </component>
+</project>

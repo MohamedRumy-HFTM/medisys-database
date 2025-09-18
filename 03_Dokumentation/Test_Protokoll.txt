@@ -1,0 +1,42 @@
+MediSys Implementierung - Testprotokoll
+========================================
+Datum: 18.09.2025
+Autor: Mohamed Rumy
+Tool: JetBrains DataGrip
+
+1. UMGEBUNG
+-----------
+- MySQL Version: 8.0.x
+- Datenbank: medisys
+- Zeichensatz: utf8mb4
+
+2. DURCHGEFÜHRTE TESTS
+----------------------
+[✓] Datenbank erstellt
+[✓] 12 Tabellen angelegt (Schema)
+[✓] Testdaten eingefügt:
+    - 8 Patienten
+    - 5 Mitarbeiter  
+    - 10 Termine
+    - 5 Behandlungen
+    - 4 Rechnungen
+[✓] Datenabfragen funktionieren
+[✓] Constraints getestet
+
+3. CONSTRAINT-TESTS
+-------------------
+- Doppelbuchungs-Constraint: ✓ Funktioniert
+  Fehler: Duplicate entry for key 'uk_termin_zeit'
+- Fremdschlüssel-Integrität: ✓ Getestet
+- CHECK Constraints: ✓ Aktiv
+
+4. PROBLEME & LÖSUNGEN
+-----------------------
+Problem: GROUP BY Fehler bei komplexen Queries
+Lösung: Alle nicht-aggregierten Spalten in GROUP BY aufnehmen
+
+5. FAZIT
+--------
+Datenbank ist vollständig funktionsfähig und 
+bereit für die Entwicklung einer Anwendung.
+Alle Geschäftsregeln sind implementiert.
